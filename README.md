@@ -9,10 +9,9 @@
 This repository curates the analysis pipeline from my graduate research at **IWFM, BUET**
 (Institute of Water and Flood Management, Bangladesh University of Engineering and Technology),
 comparing **WRF-ARW** and **MPAS-A** (limited-area configuration) across multiple physics-scheme
-members for simulating extreme precipitation and thunderstorm events over Bangladesh. A joint
+members for simulating extreme precipitation and thunderstorm events over Bangladesh. A 
 heatwave case study (Relative Humidity, Skin Temperature, 10 m Wind vs. ERA5/MODIS) was
-carried out together with labmate **Fahim** and is credited accordingly below.
-
+carried out for EGU 26 conference.
 The notebooks here are a curated, cleaned subset of a much larger experiment tree — selected to
 show the full pipeline end to end: raw model output → CF-compliant extraction → regridding →
 MET verification → skill scoring → bias-corrected observations → case-study visualization.
