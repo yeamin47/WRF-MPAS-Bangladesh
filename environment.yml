@@ -1,0 +1,19 @@
+name: wrf-mpas-bangladesh
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - numpy
+  - scipy
+  - pandas
+  - xarray
+  - netcdf4
+  - cftime
+  - dask
+  - matplotlib
+  - cartopy
+  - openpyxl
+  - pip
+  - pip:
+      - wrf-python
